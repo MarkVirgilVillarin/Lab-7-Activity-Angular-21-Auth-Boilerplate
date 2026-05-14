@@ -1,0 +1,1 @@
+{"ast":null,"code":"export * from './home.component';","map":{"version":3,"names":[],"sources":["C:\\Users\\Markshishou\\Desktop\\angular-auth-boilerplate\\src\\app\\home\\index.ts"],"sourcesContent":["export * from './home.component';"],"mappings":"AAAA,cAAc,kBAAkB","ignoreList":[]},"metadata":{},"sourceType":"module","externalDependencies":[]}
